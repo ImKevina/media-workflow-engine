@@ -1,6 +1,6 @@
 # AI Clipping Production System — Decision Log
 
-**Version:** 0.3 | **Updated:** 2026-11-16
+**Version:** 0.5 | **Updated:** 2026-11-17
 
 This log records significant decisions and their reasons. The current blueprint and linked system specifications are authoritative for approved requirements; this file preserves rationale and unresolved items. Entries below consolidate the visible planning discussion rather than claiming an independently maintained earlier log existed.
 
@@ -17,7 +17,7 @@ This log records significant decisions and their reasons. The current blueprint 
 | D009 | Agreed | Keep owner approval before publication; manual upload is an acceptable fallback. |
 | D010 | Agreed | Use audience analytics and owner critiques for content refinement rather than model training. |
 | D011 | Agreed | Folder-based persistence is sufficient initially; exact file organization remains for later design. |
-| D012 | Agreed | Defer proactive viral prediction and advanced automated trend monitoring. |
+| D012 | Agreed | Defer proactive viral prediction and advanced automated trend monitoring. D027 adds a narrower, opt-in live discovery exception; it detects events that have occurred, not predicts virality. |
 | D013 | Agreed | System 01 core design accepted by owner after simplification. |
 | D014 | Proposed | Cowork as operating environment and Claude Code for custom engineering; validate in technology/configuration planning. |
 | D015 | Open | Separate general and account-specific creative guidance now, later, or simply by sections in a single file? Revisit at infrastructure design unless owner decides earlier. |
@@ -28,7 +28,23 @@ This log records significant decisions and their reasons. The current blueprint 
 | D019 | Agreed | With every deliverable, show the entire current project tree and exact relative destination for each new or revised file so the owner can maintain a local copy. Provide an initial ZIP with real empty placeholder directories. |
 | D020 | Provisional | Establish a lightweight supporting and operational directory skeleton now; finalize operational organization during System 08. No additional system design has been approved. |
 
+| D021 | Agreed | GitHub is the owner-maintained canonical repository. Deliver every changed file with exact path, full tree, explicit change classification and Conventional Commits summary/body; flag cross-system changes and baseline uncertainty. |
+| D022 | Agreed | Manual centralized intake for stream/video links, authorized local footage and existing clips; existing clips bypass discovery. |
+| D023 | Agreed | Human candidate selection is mandatory initially. No AI subjective rejection or approval; no fixed quota. Generate plentiful distinct candidates within resource limits. |
+| D024 | Agreed | Preserve setup, reaction and payoff; allow original footage retrieval and source timestamps where available. Flexible reframing was initially acceptable if source information remains recoverable; refined by D030 to preserve raw candidate framing for downstream editing. |
+| D025 | Agreed baseline; tuning open | Start with 60 seconds pre-roll and 30 seconds post-roll (90 seconds total around a point event), with adjustable boundaries as needed. Test context completeness; not a rigid duration rule. |
+| D026 | Open | Default unreviewed candidate retention/archive policy and automatic discovery-method selection with manual override remain open. Owner explicitly wants pause/slowdown and deletion controls (D031), but did not specify automatic expiration or method-selection defaults. |
+| D027 | Agreed feature goal; implementation open | Add opt-in live highlight discovery to reduce time from event to review, alongside recording-based and manual routes. User’s second recording depicts Streamlink capture, Twitch chat counts every ten seconds, spike-triggered FFmpeg cuts and Whisper captions. Adapt only what meets the project’s requirements. Live capture/chat access, permissions, timestamps, latency, costs and quality remain untested. Do not assume public chat is accessible without auth. |
+| D028 | Proposed | Use rolling footage buffer or retained authorized stream segments, relative chat spikes and configurable context; preserve source links, timing and deduplication. Initial live sessions manually started/stopped; optional approved-creator start notifications later. Preserve human candidate and final publishing approval. |
+
+| D029 | Agreed | Relative chat activity is the signal, primarily during ongoing live streams; completed recordings may use permitted timestamp-aligned chat replay if available. Additional useful discovery funnels feed a shared candidate pool. |
+| D030 | Agreed | Preserve original raw candidate framing and defer creative layouts/reframing to production, including potential split-screen context. Optional previews must not replace source footage. |
+| D031 | Agreed controls; safeguards proposed | Plentiful candidates and event-driven bursts are welcome; no artificial daily cap for overload. Owner can pause, slow or clear the discovery/pool. Protect approved assets and shared dependencies when clearing; exact retention policy deferred. |
+| D032 | Agreed core design; details open | System 02 core design established following owner review. Intake/review interface is conceptually accepted, mockup is not final; user friendliness to be designed in System 09. Tool feasibility, automatic discovery method selection and default archive policy remain open. Proceed to System 03 design. |
+
 ## Change history
+- v0.5 — Incorporated owner review of System 02; established core design, clarified chat scope, context baseline, original framing, multiple discovery funnels and owner pool controls. Updated blueprint and decisions. System 01 unchanged; System 03 is next. No implementation or vendor selection.
+- v0.4 — Added System 02 draft including live discovery; recorded already-agreed intake, human selection and no-quota requirements; clarified System 01 selection role and Git delivery conventions. Prior System 02 design is still awaiting review. No technology selected or implemented.
 - v0.3 — Added empty placeholder directories and the agreed deliverable placement convention. Preserved System 01 design and existing filenames.
 - v0.2 — Extracted System 01 into its own specification, retained the blueprint as the project-level index, and documented the proposed per-system maintenance convention. No new production behavior approved.
 - v0.1 — Initial retrospective consolidation of System 00 and System 01. No files had previously been created for this planning record in the visible conversation. Remaining system specifications are pending.

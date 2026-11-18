@@ -1,11 +1,11 @@
 # System 01 — Creative Research & Knowledge Management
 
-**Specification revision:** 0.1 | **Planning package:** 0.2
+**Specification revision:** 0.2 | **Planning package:** 0.4
 
 **Status:** Core design approved by owner; general vs. account-specific file organization remains open.
 
 ### Purpose
-Maintain a centralized, evolving body of creative knowledge reflecting the owner's taste and understanding of engaging short-form content. Provide guidance for selection, creative direction, editing and quality review. This is a human-led process, not an autonomous research subsystem.
+Maintain a centralized, evolving body of creative knowledge reflecting the owner's taste and understanding of engaging short-form content. Provide guidance for the owner’s candidate selection, creative direction, editing and quality review. System 02 discovery may suggest candidates but does not independently approve or subjectively reject them. This is a human-led process, not an autonomous research subsystem.
 
 ### Workflow
 1. Owner gathers reference videos, screenshots, clips, advice or notes, using permitted materials.
@@ -26,7 +26,7 @@ Content selection; hooks; clip structure and payoff; pacing; visual layout and e
 | Trigger | Owner initiates a creative research or improvement session |
 | Inputs | Reference material, observations, likes/dislikes, feedback and optionally analytics |
 | Outputs | Approved creative knowledge updates; proposed SOP/template revisions; optional experiment ideas |
-| Consumers | Content selection, creative direction, video editing, quality review |
+| Consumers | Owner-led candidate selection, creative direction, video editing, quality review |
 | Storage | Markdown files and a reference folder initially |
 | Automation | No autonomous research agents, scheduled research or automated knowledge synthesis required |
 | Independent research | Optional when explicitly requested by owner |
@@ -47,7 +47,7 @@ Creative/
   REFERENCES/
   EXPERIMENTS.md       # optional if useful
 SOPs/
-  CONTENT_SELECTION.md
+  CANDIDATE_REVIEW.md  # provisional; human selection, not an AI scoring SOP
   CREATIVE_DIRECTION.md
   VIDEO_EDITING.md
   QUALITY_ASSURANCE.md

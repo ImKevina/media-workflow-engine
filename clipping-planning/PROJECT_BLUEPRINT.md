@@ -1,6 +1,6 @@
 # AI Clipping Production System — Project Blueprint
 
-**Version:** 0.3 | **Status:** Planning in progress | **Updated:** 2026-11-16
+**Version:** 0.5 | **Status:** Planning in progress | **Updated:** 2026-11-17
 
 This is the living project-level design specification and index of individual system specifications. It records the current agreed direction, not a complete implementation plan. Detailed system requirements live in their linked specifications; approved cross-system requirements live here. No development or technology commitments are authorized by this document alone. Monetization is outside the current planning scope.
 
@@ -9,7 +9,7 @@ This is the living project-level design specification and index of individual sy
 **Status:** Established; details may be refined as dependencies become clear.
 
 ### Objective
-Build a human-directed, AI-assisted short-form clipping production system, initially for one account. Reduce repetitive work involved in discovering useful moments, selecting footage, editing, preparing and reviewing videos, and collecting analytics. The owner provides creative direction, critiques, approvals and decisions; AI and software perform repeatable work. The system should support on-demand execution and, eventually, scheduled draft production, with manual publishing available as a fallback.
+Build a human-directed, AI-assisted short-form clipping production system, initially for one account. Reduce repetitive work involved in discovering useful moments, selecting footage, editing, preparing and reviewing videos, and collecting analytics. The owner provides creative direction, critiques, approvals and decisions; AI and software perform repeatable work. The system should support on-demand execution and, eventually, scheduled or event-triggered draft production, with manual publishing available as a fallback.
 
 ### Design principles
 - Human-led creativity: the owner's taste, observations and judgments guide the content system. AI can assist with discussion, analysis and application of approved preferences, not independently redefine them.
@@ -21,17 +21,17 @@ Build a human-directed, AI-assisted short-form clipping production system, initi
 - Oversight: require owner approval before publication and significant permanent creative changes. Routine execution may become more automated as reliability improves.
 - Incremental development: define acceptance criteria, implement and test capabilities individually, then integrate them. Report failures rather than inventing successful results.
 - Rights and privacy: use authorized footage, respect applicable platform terms and access restrictions, protect credentials and avoid unnecessary personal data.
-- Design for expansion without building multi-account or always-on infrastructure prematurely.
+- Design for expansion without building multi-account or always-on infrastructure prematurely. Live discovery is an opt-in feature during approved stream sessions, not continuous monitoring of all creators.
 
 ### Scope
-**Initial target:** one account; reference-driven creative development; authorized footage; raw highlight discovery; selection; AI-directed editing; technical checks and human review; manual or supported approved publishing; basic analytics and human-led iteration.
+**Initial target:** one account; reference-driven creative development; authorized footage; raw highlight discovery (recordings and opt-in live sessions); owner selection; AI-directed editing; technical checks and human review; manual or supported approved publishing; basic analytics and human-led iteration.
 
-**Later, subject to validation:** scheduled daily draft production (e.g., up to three suitable videos, not a hard quota), centralized dashboard, supported publishing automation, additional accounts, automated trend monitoring and proactive highlight prediction.
+**Later, subject to validation:** scheduled or event-triggered processing, centralized dashboard, supported publishing automation, additional accounts, automated trend monitoring and proactive highlight prediction. No fixed production quota; process owner-approved candidates within resource limits.
 
 **Not currently required:** autonomous creative research agents, continuous operation, proprietary video-understanding model training, model fine-tuning, complex database/cloud infrastructure, monetization integrations.
 
 ### High-level workflow (provisional component boundaries)
-Human + LLM creative discussion → approved creative knowledge / SOPs / templates → authorized source footage → highlight discovery and selection → creative direction → video editing and production → technical checks → owner review / revision → approved publishing → analytics → human-led refinement.
+Human + LLM creative discussion → approved creative knowledge / SOPs / templates → authorized source intake (recordings, live sources or existing clips) → highlight discovery → mandatory owner candidate selection → creative direction → video editing and production → technical checks → owner review / revision → approved publishing → analytics → human-led refinement.
 
 Cowork is a candidate operating environment; Claude Code is a candidate development tool for custom capabilities. The exact configuration, vendors, integrations, schedules and runtime are not yet selected or tested.
 
@@ -43,14 +43,21 @@ Cowork is a candidate operating environment; Claude Code is a candidate developm
 
 **Detailed specification:** [System 01 — Creative Research & Knowledge Management](systems/01_CREATIVE_RESEARCH_AND_KNOWLEDGE.md). This is the authoritative detailed design for System 01; the blueprint retains only its summary and status.
 
-## 02–11 — Remaining planning sequence
+## 02 — Content Discovery & Selection
+
+**Status:** Core design established following owner review. Technical feasibility, tool choice, retention defaults and discovery-method selection remain open.
+
+**Purpose:** Collect manually submitted authorized sources, generate a plentiful pool of raw candidates from recordings or live streams, and present them for mandatory human selection. Existing clips can bypass discovery. No daily production quota; maintain a plentiful pool with owner-controlled pause, slowdown and safe deletion. Preserve original raw framing. Chat-spike discovery is primarily live, with recorded replay only when permitted, available and time-aligned.
+
+**Detailed specification:** [System 02 — Content Discovery & Selection](systems/02_CONTENT_DISCOVERY_AND_SELECTION.md). Live discovery is a planned feature, subject to permissions and technical feasibility; no tool has been selected or tested.
+
+## 03–11 — Remaining planning sequence
 
 These are planning topics, not approved detailed specifications. Boundaries may be merged or revised to avoid unnecessary complexity.
 
 | ID | Topic | Status |
 |---|---|---|
-| 02 | Content discovery & selection | Next; not started |
-| 03 | Creative direction | Pending |
+| 03 | Creative direction | Next — design under discussion; no approved specification yet |
 | 04 | Video editing & production | Pending |
 | 05 | Quality assurance & review | Pending |
 | 06 | Publishing & distribution | Pending |
@@ -63,7 +70,7 @@ These are planning topics, not approved detailed specifications. Boundaries may 
 ### Known topics for later resolution
 - Highlight tools must be evaluated on authorized footage, useful raw clips or precise source timestamps, context preservation, reliability, integration, quality and cost. No vendor has been selected or tested in this planning package.
 - Determine how editing is executed according to owner-approved SOPs, whether through external software, custom code or both.
-- Design a simple review workflow before deciding whether a dedicated dashboard is needed initially.
+- Design a simple review workflow before deciding whether a dedicated dashboard is needed initially; eventual intake and review UI must be user-friendly and support owner-controlled discovery and candidate pool management.
 - Determine platform-specific approved publishing methods; manual fallback is acceptable.
 - Agree on analytics collection and comparable metrics, SOP/template versioning and feedback review.
 - Design the actual project folder structure, access rules, scheduling, cost limits, validation and error recovery during their relevant stages.
@@ -86,7 +93,7 @@ The planning package retains the existing root documents and `systems/` specific
 - `content/source/`, `content/raw/`, `content/drafts/`, `content/approved/`: future authorized footage and production artifacts.
 - `analytics/`, `automation/`, `permissions/`: future performance records, implementation assets and content permissions.
 
-With every new or revised deliverable, provide its exact relative destination and the complete current directory tree. Identify any newly created, moved or renamed items. Provide a complete ZIP at useful checkpoints; include explicit directory entries so empty folders survive extraction. The local copy is updated manually by the owner, not synchronized by this chat.
+With every new or revised deliverable, provide its exact relative destination and the complete current directory tree. Explicitly classify all affected files and directories as added, modified, moved, renamed or deleted; supply every new or replacement file, list affected unchanged systems, explain changes and provide a Conventional Commits summary and body. The owner maintains the canonical GitHub repository; do not silently revise prior files. If the canonical version cannot be verified, disclose the discrepancy before overwriting. Preserve approved requirements and mark draft requirements separately. Provide a complete ZIP at useful checkpoints; include explicit directory entries so empty folders survive extraction. The local copy is updated manually by the owner, not synchronized by this chat.
 
 ## Final handoff (planned)
 Consolidate approved sections into a PRD, system/workflow design specification, tool evaluation and implementation plan, SOP and infrastructure framework, Claude configuration instructions and milestone-level acceptance tests. Avoid duplicating documents if a smaller set provides the same clarity. Explicitly identify unresolved assumptions and experiments rather than presenting them as completed decisions.
