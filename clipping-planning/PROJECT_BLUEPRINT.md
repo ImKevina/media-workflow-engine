@@ -1,8 +1,8 @@
 # AI Clipping Production System — Project Blueprint
 
-**Version:** 0.8 | **Status:** Planning in progress | **Updated:** 2026-11-20
+**Version:** 0.9 | **Status:** MVP planning complete; implementation not started | **Updated:** 2026-11-20
 
-This is the living project-level design specification and index of individual system specifications. It records the current agreed direction, not a complete implementation plan. Detailed system requirements live in their linked specifications; approved cross-system requirements live here. No development or technology commitments are authorized by this document alone. Monetization is outside the current planning scope.
+This is the living project-level design specification and index of individual system specifications. It records the current agreed direction; the linked roadmap and acceptance criteria guide implementation. Detailed system requirements live in their linked specifications; approved cross-system requirements live here. No development or technology commitments are authorized by this document alone. Monetization is outside the current planning scope.
 
 ## 00 — Project vision, requirements and principles
 
@@ -19,7 +19,7 @@ Build a human-directed, AI-assisted short-form clipping production system, initi
 - Separate discovery and production responsibilities: raw candidate footage or source timestamps are needed before custom creative decisions and editing; optional vendor editing capabilities may still be evaluated.
 - Evidence-based improvement: compare content performance and human feedback; distinguish observations from hypotheses and avoid premature conclusions. No AI model training is planned.
 - Oversight: require owner approval before publication and significant permanent creative changes. Routine execution may become more automated as reliability improves.
-- Incremental development: define acceptance criteria, implement and test capabilities individually, then integrate them. Report failures rather than inventing successful results.
+- Practical development: use detailed modular requirements and flexible milestones; validate a simple end-to-end path early, combine related work as appropriate, and test material capabilities. Avoid rigid process or premature optimization. Report failures rather than inventing successful results.
 - Rights and privacy: use authorized footage, respect applicable platform terms and access restrictions, protect credentials and avoid unnecessary personal data.
 - Design for expansion without building multi-account or indiscriminate monitoring prematurely. Cloud-first infrastructure is required from the initial MVP; live discovery remains opt-in during approved stream sessions, not continuous monitoring of all creators.
 
@@ -65,7 +65,7 @@ The MVP replaces the detailed sequential endgame planning path. Systems 01 and 0
 | 03 | [Video production & review](systems/03_VIDEO_PRODUCTION_AND_REVIEW.md) | Approved MVP requirements; tools untested |
 | 04 | [Publishing & analytics](systems/04_PUBLISHING_AND_ANALYTICS.md) | Approved MVP requirements; integrations untested |
 | 05 | [Infrastructure & orchestration](systems/05_INFRASTRUCTURE_AND_ORCHESTRATION.md) | Approved core design; provider and implementation details open |
-| 06 | Implementation & handoff | Next — awaiting design review |
+| 06 | [Implementation & handoff](roadmap/IMPLEMENTATION_ROADMAP.md) | Approved planning direction; development not started |
 
 ### Known topics for later resolution
 - Highlight tools must be evaluated on authorized footage, useful raw clips or precise source timestamps, context preservation, reliability, integration, quality and cost. No vendor has been selected or tested in this planning package.
@@ -95,5 +95,5 @@ The planning package retains the existing root documents and `systems/` specific
 
 With every new or revised deliverable, provide its exact relative destination and the complete current directory tree. Explicitly classify all affected files and directories as added, modified, moved, renamed or deleted; supply every new or replacement file, list affected unchanged systems, explain changes and provide a Conventional Commits summary and body. The owner maintains the canonical GitHub repository; do not silently revise prior files. If the canonical version cannot be verified, disclose the discrepancy before overwriting. Preserve approved requirements and mark draft requirements separately. Provide a complete ZIP at useful checkpoints; include explicit directory entries so empty folders survive extraction. The local copy is updated manually by the owner, not synchronized by this chat.
 
-## Final handoff (planned)
-Consolidate approved sections into a PRD, system/workflow design specification, tool evaluation and implementation plan, SOP and infrastructure framework, Claude configuration instructions and milestone-level acceptance tests. Avoid duplicating documents if a smaller set provides the same clarity. Explicitly identify unresolved assumptions and experiments rather than presenting them as completed decisions.
+## Final handoff (v0.9)
+The approved system specifications and this blueprint are the detailed requirements. [CLAUDE.md](CLAUDE.md) is the standing instruction index, [HANDOFF_PROMPT.md](HANDOFF_PROMPT.md) is the initial onboarding request, [IMPLEMENTATION_ROADMAP.md](roadmap/IMPLEMENTATION_ROADMAP.md) provides flexible sequencing and [ACCEPTANCE_CRITERIA.md](testing/ACCEPTANCE_CRITERIA.md) provides validation checks. Do not duplicate the specifications into a separate monolithic PRD. Onboard with broad context once, then selectively retrieve relevant documents and operational evidence for each task. Keep durable progress and decisions as implementation proceeds. The owner approves substantive changes and permission/cost boundaries, not every routine engineering decision. Planning completion does not mean a working deployment, chosen provider, validated integration or approved spend. All operational files and placeholder directories are subject to actual implementation needs.

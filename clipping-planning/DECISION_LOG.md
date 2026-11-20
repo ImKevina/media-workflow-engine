@@ -1,6 +1,6 @@
 # AI Clipping Production System — Decision Log
 
-**Version:** 0.8 | **Updated:** 2026-11-20
+**Version:** 0.9 | **Updated:** 2026-11-20
 
 This log records significant decisions and their reasons. The current blueprint and linked system specifications are authoritative for approved requirements; this file preserves rationale and unresolved items. Entries below consolidate the visible planning discussion rather than claiming an independently maintained earlier log existed.
 
@@ -60,7 +60,12 @@ This log records significant decisions and their reasons. The current blueprint 
 | D046 | Implementation defaults / details open | Cloud access must be authenticated, media private, approval/state durable, hosted compute and spending controlled, secrets isolated and data recoverable. Use one set of creative guidance initially, with modular organization when needed; exact schema, provider, deployment and account-specific organization remain open. Historical folder/local-first proposals are superseded where inconsistent; local development and file-based persistence remain options. |
 | D047 | Agreed core design | Stage 05 established; Stage 06 implementation and handoff next. No services provisioned, tools installed or spend authorized. |
 
+| D048 | Agreed | Prefer comprehensive, high-quality modular handoff context over rigid incremental development. Keep flexible milestones, combine related work where useful and establish the manual-input production path early. Avoid premature endgame optimization. |
+| D049 | Agreed | Use concise standing instructions and an initial handoff prompt with detailed requirements retrieved from organized files. Avoid unnecessary context repetition; maintain durable work progress across sessions. |
+| D050 | Agreed direction; implementation open | Finalize the MVP planning package with four handoff documents: CLAUDE.md, implementation roadmap, acceptance criteria and initial handoff prompt. Begin with Claude onboarding and research, then approved implementation. Provider, tools, costs, runtime authentication and integration feasibility remain open. No execution or deployment authorized by planning. |
+
 ## Change history
+- v0.9 — Completed MVP planning; added four handoff documents and updated blueprint and decision log. Retained Systems 01–05 and endgame reference unchanged. Roadmap is flexible, context is modular, and implementation/test results remain unverified.
 - v0.8 — Finalized cloud-first infrastructure, dashboard and lean assistant architecture. Added Stage 05 specification; updated blueprint, decision log, Systems 01–04 and endgame reference for consistency. No cloud provider or technical stack selected or tested; no deployment or spending.
 - v0.7 — Added approved Stage 04 publishing and analytics specification; prioritized early upload automation with manual fallback, native analytics, optional storage and persistent clip IDs. Updated blueprint and decision log. Systems 01–03 and endgame reference unchanged. No integrations implemented or accounts connected.
 - v0.6 — Established MVP planning sequence and approved Stage 03; added endgame reference, modular SOP guidance and proactive tool research/security guardrails. Updated Systems 01 and 02 for MVP interfaces; core creative/discovery requirements unchanged. No software installed, no Git branch created.
