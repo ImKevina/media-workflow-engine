@@ -1,6 +1,6 @@
 # AI Clipping Production System — Decision Log
 
-**Version:** 0.5 | **Updated:** 2026-11-17
+**Version:** 0.6 | **Updated:** 2026-11-18
 
 This log records significant decisions and their reasons. The current blueprint and linked system specifications are authoritative for approved requirements; this file preserves rationale and unresolved items. Entries below consolidate the visible planning discussion rather than claiming an independently maintained earlier log existed.
 
@@ -42,7 +42,15 @@ This log records significant decisions and their reasons. The current blueprint 
 | D031 | Agreed controls; safeguards proposed | Plentiful candidates and event-driven bursts are welcome; no artificial daily cap for overload. Owner can pause, slow or clear the discovery/pool. Protect approved assets and shared dependencies when clearing; exact retention policy deferred. |
 | D032 | Agreed core design; details open | System 02 core design established following owner review. Intake/review interface is conceptually accepted, mockup is not final; user friendliness to be designed in System 09. Tool feasibility, automatic discovery method selection and default archive policy remain open. Proceed to System 03 design. |
 
+| D033 | Agreed | Pivot to an end-to-end MVP rather than completing eleven granular system designs first. Preserve endgame vision for later; retain approved Systems 01 and 02 with incremental implementation and manual fallback. |
+| D034 | Agreed | Merge creative direction, editing, basic quality checks and human finished-video review into MVP Stage 03. No separate agents or routine editing-plan approval required; owner controls revisions and final approval. |
+| D035 | Agreed | Organize SOPs into useful files/subfolders as needed; clip-type grouping is optional. Defer exact structure until infrastructure design or implementation. |
+| D036 | Agreed | Claude should proactively investigate and propose existing tools, plugins, skills and reusable workflows beyond its native capabilities; may propose custom skills/scripts or small repositories if suitable tools are unavailable. |
+| D037 | Agreed guardrails; details proposed | Review and owner approval before new external dependency/skill installation or execution, access expansion, external data sharing or spending. Protect API credentials and use least privilege, pinned dependencies and isolated testing where practical. Security measures are proposed implementation defaults, not a verified environment. |
+| D038 | Open | Select and test production tools on authorized footage; initial editing styles and actual SOP contents emerge from owner references and iteration. Publishing and analytics design is next. |
+
 ## Change history
+- v0.6 — Established MVP planning sequence and approved Stage 03; added endgame reference, modular SOP guidance and proactive tool research/security guardrails. Updated Systems 01 and 02 for MVP interfaces; core creative/discovery requirements unchanged. No software installed, no Git branch created.
 - v0.5 — Incorporated owner review of System 02; established core design, clarified chat scope, context baseline, original framing, multiple discovery funnels and owner pool controls. Updated blueprint and decisions. System 01 unchanged; System 03 is next. No implementation or vendor selection.
 - v0.4 — Added System 02 draft including live discovery; recorded already-agreed intake, human selection and no-quota requirements; clarified System 01 selection role and Git delivery conventions. Prior System 02 design is still awaiting review. No technology selected or implemented.
 - v0.3 — Added empty placeholder directories and the agreed deliverable placement convention. Preserved System 01 design and existing filenames.

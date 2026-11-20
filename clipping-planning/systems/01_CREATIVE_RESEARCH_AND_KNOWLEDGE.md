@@ -1,6 +1,6 @@
 # System 01 — Creative Research & Knowledge Management
 
-**Specification revision:** 0.2 | **Planning package:** 0.4
+**Specification revision:** 0.3 | **Planning package:** 0.6
 
 **Status:** Core design approved by owner; general vs. account-specific file organization remains open.
 
@@ -29,7 +29,7 @@ Content selection; hooks; clip structure and payoff; pacing; visual layout and e
 | Consumers | Owner-led candidate selection, creative direction, video editing, quality review |
 | Storage | Markdown files and a reference folder initially |
 | Automation | No autonomous research agents, scheduled research or automated knowledge synthesis required |
-| Independent research | Optional when explicitly requested by owner |
+| Independent creative research | Optional when explicitly requested by owner; proactive technical tool research is distinct and permitted under project guardrails |
 | Approval | Owner approves creative knowledge updates and permanent production changes |
 | Failure handling | If a reference is inaccessible or evidence insufficient, disclose it and use the owner's observations or request accessible material; do not invent findings |
 
@@ -48,12 +48,11 @@ Creative/
   EXPERIMENTS.md       # optional if useful
 SOPs/
   CANDIDATE_REVIEW.md  # provisional; human selection, not an AI scoring SOP
-  CREATIVE_DIRECTION.md
-  VIDEO_EDITING.md
-  QUALITY_ASSURANCE.md
+  VIDEO_EDITING.md      # provisional; production and review guidance
+  # Add task- or style-specific files/subfolders only when useful.
 Templates/
 ```
-Keep the initial format simple. Whether general and account-specific guidance should live in distinct files or sections will be decided in infrastructure planning. These are proposed production files, not the planning documents in this package.
+Keep the initial format simple. The owner approved modular SOP files/subfolders when they improve retrieval or execution; no mandatory taxonomy by clip type. The integrated MVP Stage 03 production workflow consumes the relevant guidance. Whether general and account-specific guidance should live in distinct files or sections will be decided in infrastructure planning. These are proposed production files, not the planning documents in this package.
 
 ### Acceptance criteria
 - The owner can initiate a discussion and turn approved conclusions into durable knowledge without requiring independent agents.

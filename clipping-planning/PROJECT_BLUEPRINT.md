@@ -1,6 +1,6 @@
 # AI Clipping Production System — Project Blueprint
 
-**Version:** 0.5 | **Status:** Planning in progress | **Updated:** 2026-11-17
+**Version:** 0.6 | **Status:** Planning in progress | **Updated:** 2026-11-18
 
 This is the living project-level design specification and index of individual system specifications. It records the current agreed direction, not a complete implementation plan. Detailed system requirements live in their linked specifications; approved cross-system requirements live here. No development or technology commitments are authorized by this document alone. Monetization is outside the current planning scope.
 
@@ -23,6 +23,9 @@ Build a human-directed, AI-assisted short-form clipping production system, initi
 - Rights and privacy: use authorized footage, respect applicable platform terms and access restrictions, protect credentials and avoid unnecessary personal data.
 - Design for expansion without building multi-account or always-on infrastructure prematurely. Live discovery is an opt-in feature during approved stream sessions, not continuous monitoring of all creators.
 
+- Extensible toolkit: Claude may proactively investigate and propose tools, MCP integrations, plugins, skills and open-source software, and suggest reusable custom skills or small tools. Evaluate existing solutions before building. Research is permitted; new external code installation/execution, permissions, spending and external data sharing require owner approval and security review. Keep credentials out of repositories and untrusted tools. See Stage 03 for guardrails.
+- MVP first: prove a complete usable workflow before adding advanced automation or specialized agents. Preserve the endgame vision as reference, not an implementation mandate.
+
 ### Scope
 **Initial target:** one account; reference-driven creative development; authorized footage; raw highlight discovery (recordings and opt-in live sessions); owner selection; AI-directed editing; technical checks and human review; manual or supported approved publishing; basic analytics and human-led iteration.
 
@@ -31,13 +34,13 @@ Build a human-directed, AI-assisted short-form clipping production system, initi
 **Not currently required:** autonomous creative research agents, continuous operation, proprietary video-understanding model training, model fine-tuning, complex database/cloud infrastructure, monetization integrations.
 
 ### High-level workflow (provisional component boundaries)
-Human + LLM creative discussion → approved creative knowledge / SOPs / templates → authorized source intake (recordings, live sources or existing clips) → highlight discovery → mandatory owner candidate selection → creative direction → video editing and production → technical checks → owner review / revision → approved publishing → analytics → human-led refinement.
+Human + LLM creative discussion → approved creative knowledge / SOPs / templates → authorized source intake (recordings, live sources or existing clips) → highlight discovery → mandatory owner candidate selection → integrated AI video production (creative direction, editing, basic checks) → owner review / revision → approved publishing → analytics → human-led refinement.
 
 Cowork is a candidate operating environment; Claude Code is a candidate development tool for custom capabilities. The exact configuration, vendors, integrations, schedules and runtime are not yet selected or tested.
 
 ## 01 — Creative Research & Knowledge Management
 
-**Status:** Core design approved; general versus account-specific organization deferred to System 08.
+**Status:** Core design approved; general versus account-specific organization deferred to MVP Stage 05.
 
 **Purpose:** Human-led creative research with LLM-assisted discussion, documentation and refinement of approved knowledge, SOPs and templates. No autonomous research agents are required.
 
@@ -51,21 +54,18 @@ Cowork is a candidate operating environment; Claude Code is a candidate developm
 
 **Detailed specification:** [System 02 — Content Discovery & Selection](systems/02_CONTENT_DISCOVERY_AND_SELECTION.md). Live discovery is a planned feature, subject to permissions and technical feasibility; no tool has been selected or tested.
 
-## 03–11 — Remaining planning sequence
+## MVP planning sequence
 
-These are planning topics, not approved detailed specifications. Boundaries may be merged or revised to avoid unnecessary complexity.
+The MVP replaces the detailed sequential endgame planning path. Systems 01 and 02 retain their approved core designs. The [endgame reference](roadmap/ENDGAME_VISION.md) preserves deferred ideas. Implement the simplest usable route first; add recorded/live discovery capabilities incrementally, with manual fallback.
 
 | ID | Topic | Status |
 |---|---|---|
-| 03 | Creative direction | Next — design under discussion; no approved specification yet |
-| 04 | Video editing & production | Pending |
-| 05 | Quality assurance & review | Pending |
-| 06 | Publishing & distribution | Pending |
-| 07 | Analytics & improvement | Pending |
-| 08 | Project infrastructure | Pending |
-| 09 | Orchestration & management | Pending |
-| 10 | Technology & Claude configuration | Pending |
-| 11 | Implementation & handoff | Pending |
+| 01 | Creative knowledge management | Approved |
+| 02 | Content discovery and selection | Approved core design; feasibility open |
+| 03 | [Video production & review](systems/03_VIDEO_PRODUCTION_AND_REVIEW.md) | Approved MVP requirements; tools untested |
+| 04 | Publishing & analytics | Next — awaiting review |
+| 05 | Infrastructure & orchestration (including technology and Claude configuration) | Pending |
+| 06 | Implementation & handoff | Pending |
 
 ### Known topics for later resolution
 - Highlight tools must be evaluated on authorized footage, useful raw clips or precise source timestamps, context preservation, reliability, integration, quality and cost. No vendor has been selected or tested in this planning package.
@@ -78,14 +78,14 @@ These are planning topics, not approved detailed specifications. Boundaries may 
 ## Planning documentation convention
 
 - Keep this blueprint concise: overall scope, shared requirements, architecture, progress and links to system specifications.
-- Maintain one detailed Markdown specification per approved system in `systems/`. Include purpose, responsibilities, inputs/outputs, workflow, constraints, interfaces, acceptance criteria and open questions where applicable; avoid unnecessary sections for simple systems.
+- Maintain one concise Markdown specification per approved MVP stage/system in `systems/`. Include purpose, responsibilities, inputs/outputs, workflow, constraints, interfaces, acceptance criteria and open questions where applicable; avoid unnecessary sections for simple systems.
 - Maintain the decision log for rationale, open decisions and change history. Do not duplicate detailed requirements across documents.
 - After each approved design review, update affected specifications, the blueprint index and the decision log; record cross-system implications and increment the package version. Keep draft proposals distinct from agreed requirements.
-- Operational SOPs, creative knowledge and templates are separate from planning specifications and will be established during the relevant implementation stages.
+- Operational SOPs, creative knowledge and templates are separate from planning specifications and will be established during implementation. Group SOPs under the existing `SOPs/` directory into useful files or subfolders as needs emerge (not necessarily by clip type); avoid premature taxonomy.
 
 ## Working directory convention (v0.3)
 
-The planning package retains the existing root documents and `systems/` specifications. Supporting directories are empty placeholders until appropriate deliverables are produced. The operational directories are provisional until System 08; creating them does not approve an implementation, tool choice, or workflow.
+The planning package retains the existing root documents and `systems/` specifications. Supporting directories are empty placeholders until appropriate deliverables are produced. The operational directories are provisional until MVP Stage 05; creating them does not approve an implementation, tool choice, or workflow.
 
 - `research/tool-evaluations/`: tool investigations and comparisons.
 - `workflows/`, `roadmap/`, `testing/`: additional planning deliverables if needed.
