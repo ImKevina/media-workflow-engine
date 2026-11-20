@@ -1,6 +1,6 @@
 # AI Clipping Production System — Project Blueprint
 
-**Version:** 0.7 | **Status:** Planning in progress | **Updated:** 2026-11-19
+**Version:** 0.8 | **Status:** Planning in progress | **Updated:** 2026-11-20
 
 This is the living project-level design specification and index of individual system specifications. It records the current agreed direction, not a complete implementation plan. Detailed system requirements live in their linked specifications; approved cross-system requirements live here. No development or technology commitments are authorized by this document alone. Monetization is outside the current planning scope.
 
@@ -21,26 +21,26 @@ Build a human-directed, AI-assisted short-form clipping production system, initi
 - Oversight: require owner approval before publication and significant permanent creative changes. Routine execution may become more automated as reliability improves.
 - Incremental development: define acceptance criteria, implement and test capabilities individually, then integrate them. Report failures rather than inventing successful results.
 - Rights and privacy: use authorized footage, respect applicable platform terms and access restrictions, protect credentials and avoid unnecessary personal data.
-- Design for expansion without building multi-account or always-on infrastructure prematurely. Live discovery is an opt-in feature during approved stream sessions, not continuous monitoring of all creators.
+- Design for expansion without building multi-account or indiscriminate monitoring prematurely. Cloud-first infrastructure is required from the initial MVP; live discovery remains opt-in during approved stream sessions, not continuous monitoring of all creators.
 
 - Extensible toolkit: Claude may proactively investigate and propose tools, MCP integrations, plugins, skills and open-source software, and suggest reusable custom skills or small tools. Evaluate existing solutions before building. Research is permitted; new external code installation/execution, permissions, spending and external data sharing require owner approval and security review. Keep credentials out of repositories and untrusted tools. See Stage 03 for guardrails.
 - MVP first: prove a complete usable workflow before adding advanced automation or specialized agents. Preserve the endgame vision as reference, not an implementation mandate.
 
 ### Scope
-**Initial target:** one account; reference-driven creative development; authorized footage; raw highlight discovery (recordings and opt-in live sessions); owner selection; AI-directed editing; technical checks and human review; manual or supported approved publishing, with early upload automation a priority when feasible; native creator analytics and human-led iteration.
+**Initial target:** one account; reference-driven creative development; authorized footage; raw highlight discovery (recordings and opt-in live sessions); owner selection; AI-directed editing; technical checks and human review; manual or supported approved publishing, with early upload automation a priority when feasible; native creator analytics and human-led iteration; a simple authenticated cloud-hosted dashboard, shared persistent storage and workflow state accessible from the owner’s computers.
 
-**Later, subject to validation:** scheduled or event-triggered processing, centralized dashboard, further publishing automation, additional accounts, automated trend monitoring and proactive highlight prediction. No fixed production quota; process owner-approved candidates within resource limits.
+**Later, subject to validation:** additional scheduling or event-triggered processing, dashboard enhancements, further publishing automation, additional accounts, automated trend monitoring and proactive highlight prediction. No fixed production quota; process owner-approved candidates within resource limits.
 
-**Not currently required:** autonomous creative research agents, continuous operation, proprietary video-understanding model training, model fine-tuning, complex database/cloud infrastructure (a lightweight database is acceptable if justified), monetization integrations.
+**Not currently required:** autonomous creative research agents, 24/7 AI reasoning, proprietary video-understanding model training, model fine-tuning, unnecessarily complex infrastructure or databases, monetization integrations.
 
 ### High-level workflow (provisional component boundaries)
 Human + LLM creative discussion → approved creative knowledge / SOPs / templates → authorized source intake (recordings, live sources or existing clips) → highlight discovery → mandatory owner candidate selection → integrated AI video production (creative direction, editing, basic checks) → owner review / revision → approved publishing → analytics → human-led refinement.
 
-Cowork is a candidate operating environment; Claude Code is a candidate development tool for custom capabilities. The exact configuration, vendors, integrations, schedules and runtime are not yet selected or tested.
+Cowork is a candidate operating environment; Claude Code is a candidate development tool for custom capabilities. One primary Claude assistant with reusable skills, scripts and approved tools is the initial architecture. Cloud-first is established; the exact provider, configuration, vendors, integrations and schedules are not yet selected or tested.
 
 ## 01 — Creative Research & Knowledge Management
 
-**Status:** Core design approved; general versus account-specific organization deferred to MVP Stage 05.
+**Status:** Core design approved; single-account guidance is sufficient initially, with exact shared/account-specific organization open for implementation.
 
 **Purpose:** Human-led creative research with LLM-assisted discussion, documentation and refinement of approved knowledge, SOPs and templates. No autonomous research agents are required.
 
@@ -64,16 +64,16 @@ The MVP replaces the detailed sequential endgame planning path. Systems 01 and 0
 | 02 | Content discovery and selection | Approved core design; feasibility open |
 | 03 | [Video production & review](systems/03_VIDEO_PRODUCTION_AND_REVIEW.md) | Approved MVP requirements; tools untested |
 | 04 | [Publishing & analytics](systems/04_PUBLISHING_AND_ANALYTICS.md) | Approved MVP requirements; integrations untested |
-| 05 | Infrastructure & orchestration (including technology and Claude configuration) | Next — awaiting design review |
-| 06 | Implementation & handoff | Pending |
+| 05 | [Infrastructure & orchestration](systems/05_INFRASTRUCTURE_AND_ORCHESTRATION.md) | Approved core design; provider and implementation details open |
+| 06 | Implementation & handoff | Next — awaiting design review |
 
 ### Known topics for later resolution
 - Highlight tools must be evaluated on authorized footage, useful raw clips or precise source timestamps, context preservation, reliability, integration, quality and cost. No vendor has been selected or tested in this planning package.
 - Determine how editing is executed according to owner-approved SOPs, whether through external software, custom code or both.
-- Design a simple review workflow before deciding whether a dedicated dashboard is needed initially; eventual intake and review UI must be user-friendly and support owner-controlled discovery and candidate pool management.
+- Include a simple cloud-hosted dashboard in the MVP; refine usability during implementation. Support owner-controlled discovery, candidate pool management, video playback and both approval checkpoints.
 - Investigate authorized platform-specific publishing automation early; manual upload remains a non-blocking fallback. Preserve owner approval for the actual final video and intended destinations, and platform consent requirements.
 - Use native creator analytics where available; only store or import metrics when useful. Choose file or lightweight database storage based on workflow needs. Maintain a persistent clip ID linked to each post, platform, and publication record; compare equivalent metrics/windows.
-- Design the actual project folder structure, access rules, scheduling, cost limits, validation and error recovery during their relevant stages.
+- Choose a minimal cloud stack with persistent media and operational state, authenticated access, background processing, cost controls and recovery. Exact folder structure, schemas, provider, runtime configuration, cost limits and validation remain implementation decisions.
 
 ## Planning documentation convention
 
@@ -85,7 +85,7 @@ The MVP replaces the detailed sequential endgame planning path. Systems 01 and 0
 
 ## Working directory convention (v0.3)
 
-The planning package retains the existing root documents and `systems/` specifications. Supporting directories are empty placeholders until appropriate deliverables are produced. The operational directories are provisional until MVP Stage 05; creating them does not approve an implementation, tool choice, or workflow.
+The planning package retains the existing root documents and `systems/` specifications. Supporting directories are empty placeholders until appropriate deliverables are produced. The operational directories remain provisional implementation conventions; actual media and runtime state belong in protected cloud storage, not Git. Creating placeholder directories does not approve an implementation or tool choice.
 
 - `research/tool-evaluations/`: tool investigations and comparisons.
 - `workflows/`, `roadmap/`, `testing/`: additional planning deliverables if needed.

@@ -1,6 +1,6 @@
 # AI Clipping Production System — Decision Log
 
-**Version:** 0.7 | **Updated:** 2026-11-19
+**Version:** 0.8 | **Updated:** 2026-11-20
 
 This log records significant decisions and their reasons. The current blueprint and linked system specifications are authoritative for approved requirements; this file preserves rationale and unresolved items. Entries below consolidate the visible planning discussion rather than claiming an independently maintained earlier log existed.
 
@@ -54,7 +54,14 @@ This log records significant decisions and their reasons. The current blueprint 
 | D041 | Agreed | Persistent clip identifier follows source, candidate, draft, approved output and each published post. Link performance to specific publication records and compare equivalent measurement windows. Naming/schema deferred to Stage 05. |
 | D042 | Agreed | Review performance on demand with Claude; owner approves lasting creative/SOP changes. No autonomous optimization or monetization tracking in MVP. Stage 04 established; Stage 05 is next. |
 
+| D043 | Agreed | Cloud-first hosting from the initial MVP, not a local-first operational runtime: owner uses multiple computers. Shared durable media and state; hosted jobs independent of any one device. Provider, budget and service choices remain open. |
+| D044 | Agreed | Include a simple dashboard in the MVP using the Stage 05 mockup as a conceptual baseline; refine appearance and feature breadth later. |
+| D045 | Agreed | One primary Claude assistant plus skills, scripts and approved integrations; specialized agents only if justified. Cowork/Code division remains a candidate, not a binding tool choice. |
+| D046 | Implementation defaults / details open | Cloud access must be authenticated, media private, approval/state durable, hosted compute and spending controlled, secrets isolated and data recoverable. Use one set of creative guidance initially, with modular organization when needed; exact schema, provider, deployment and account-specific organization remain open. Historical folder/local-first proposals are superseded where inconsistent; local development and file-based persistence remain options. |
+| D047 | Agreed core design | Stage 05 established; Stage 06 implementation and handoff next. No services provisioned, tools installed or spend authorized. |
+
 ## Change history
+- v0.8 — Finalized cloud-first infrastructure, dashboard and lean assistant architecture. Added Stage 05 specification; updated blueprint, decision log, Systems 01–04 and endgame reference for consistency. No cloud provider or technical stack selected or tested; no deployment or spending.
 - v0.7 — Added approved Stage 04 publishing and analytics specification; prioritized early upload automation with manual fallback, native analytics, optional storage and persistent clip IDs. Updated blueprint and decision log. Systems 01–03 and endgame reference unchanged. No integrations implemented or accounts connected.
 - v0.6 — Established MVP planning sequence and approved Stage 03; added endgame reference, modular SOP guidance and proactive tool research/security guardrails. Updated Systems 01 and 02 for MVP interfaces; core creative/discovery requirements unchanged. No software installed, no Git branch created.
 - v0.5 — Incorporated owner review of System 02; established core design, clarified chat scope, context baseline, original framing, multiple discovery funnels and owner pool controls. Updated blueprint and decisions. System 01 unchanged; System 03 is next. No implementation or vendor selection.

@@ -1,14 +1,14 @@
 # System 02 — Content Discovery & Selection
 
-**Specification revision:** 1.1 planning | **Planning package:** 0.6 | **Date:** 2026-11-18
+**Specification revision:** 1.2 planning | **Planning package:** 0.8 | **Date:** 2026-11-20
 
-**Status:** Core design established following owner review; implementation choices and explicitly identified open decisions remain unresolved. No tool or runtime has been tested or selected.
+**Status:** Core design established following owner review; implementation choices and explicitly identified open decisions remain unresolved. Cloud-first runtime direction is approved; no provider or tool has been tested or selected.
 
 ## Purpose and boundaries
 Provide plentiful, distinct, potentially engaging raw clips from manually submitted authorized footage, preserving context for owner selection. Reduce manual searching, not creative control. No fixed daily production quota. Only explicitly owner-approved candidates proceed to System 03. Editing and publication remain downstream. Use suitable external software or custom tools; no vendor or stack is mandated.
 
 ## Intake and discovery modes
-One centralized intake interface/queue (eventual user-friendly dashboard; simple folder or prompt initially). The earlier mockup is illustrative, not an approved UI. Prefer minimal input friction; finalize interaction design in MVP Stage 05. Accept authorized recording links, local video files, live stream links and already-cut clips, optionally with instructions. Verify source availability, recording/reuse and processing permissions, and permitted access before processing. Reject or hold restricted or unauthorized sources; no bypass of access limits. Existing clips bypass discovery but still enter human review. Preserve manual fallback if automated tools are unavailable.
+One centralized intake interface/queue, exposed in the MVP cloud-hosted dashboard. A prompt or direct test submission may be used during development. The earlier mockup is illustrative, not final UI design. Prefer minimal input friction and support uploading authorized files from any owner device. Accept authorized recording links, local video files, live stream links and already-cut clips, optionally with instructions. Verify source availability, recording/reuse and processing permissions, and permitted access before processing. Reject or hold restricted or unauthorized sources; no bypass of access limits. Existing clips bypass discovery but still enter human review. Preserve manual fallback if automated tools are unavailable.
 
 | Mode | Trigger | Output |
 |---|---|---|
@@ -32,7 +32,7 @@ The second owner-provided screen recording (ScreenRecording_11-17-2026 19-17-53_
 ### Feasibility and technical research
 - Twitch documents EventSub stream.online notifications and authenticated chat subscriptions: https://dev.twitch.tv/docs/eventsub/reference/stream and https://dev.twitch.tv/docs/chat/authenticating/ . The recording's claim of no account/token for chat is not established for official integrations. Historical chat access is separate and not assumed.
 - Streamlink documents file output/recording: https://streamlink.github.io/cli.html . Evaluate on permitted sources only; this is not a guarantee of rights, platform approval or reliable capture.
-- Evaluate existing live clipping services before writing custom code. Streamlink, simple statistics, FFmpeg and optionally Whisper are candidates, not commitments. Live processing requires a running worker during the session; Claude Code can build it but need not stay in the processing loop. Local runtime initially is a candidate; hosted operation/automatic triggers are later choices.
+- Evaluate existing live clipping services before writing custom code. Streamlink, simple statistics, FFmpeg and optionally Whisper are candidates, not commitments. Live processing requires a running worker during the session; Claude Code can build it but need not stay in the processing loop. Use a hosted worker for MVP live sessions so processing can continue when the owner’s computer disconnects; provider and automatic triggers remain open. Stop or pause sessions on owner request and enforce resource limits.
 - Compare event-to-candidate latency, usable candidates per session, missed highlights, false triggers, context completeness, resource usage, and owner review workload. First-mover benefit is a hypothesis, not guaranteed views. Free software does not imply free storage, compute or network costs.
 
 ## Shared candidate extraction and review

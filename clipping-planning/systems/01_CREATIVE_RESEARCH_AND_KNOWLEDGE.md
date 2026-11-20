@@ -1,8 +1,8 @@
 # System 01 — Creative Research & Knowledge Management
 
-**Specification revision:** 0.3 | **Planning package:** 0.6
+**Specification revision:** 0.4 | **Planning package:** 0.8
 
-**Status:** Core design approved by owner; general vs. account-specific file organization remains open.
+**Status:** Core design approved by owner; general vs. account-specific file organization remains open; shared access from the cloud runtime is required.
 
 ### Purpose
 Maintain a centralized, evolving body of creative knowledge reflecting the owner's taste and understanding of engaging short-form content. Provide guidance for the owner’s candidate selection, creative direction, editing and quality review. System 02 discovery may suggest candidates but does not independently approve or subjectively reject them. This is a human-led process, not an autonomous research subsystem.
@@ -52,7 +52,7 @@ SOPs/
   # Add task- or style-specific files/subfolders only when useful.
 Templates/
 ```
-Keep the initial format simple. The owner approved modular SOP files/subfolders when they improve retrieval or execution; no mandatory taxonomy by clip type. The integrated MVP Stage 03 production workflow consumes the relevant guidance. Whether general and account-specific guidance should live in distinct files or sections will be decided in infrastructure planning. These are proposed production files, not the planning documents in this package.
+Keep the initial format simple. The owner approved modular SOP files/subfolders when they improve retrieval or execution; no mandatory taxonomy by clip type. The integrated MVP Stage 03 production workflow consumes the relevant guidance. Start with one set of guidance for the initial account; separate shared and account-specific guidance when justified. Exact organization remains open at implementation. Version-controlled text and approved references must be accessible to the cloud runtime across sessions and owner devices; private media stays in protected storage. These are proposed production files, not the planning documents in this package.
 
 ### Acceptance criteria
 - The owner can initiate a discussion and turn approved conclusions into durable knowledge without requiring independent agents.
