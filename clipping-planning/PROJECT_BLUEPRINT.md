@@ -1,6 +1,6 @@
 # AI Clipping Production System — Project Blueprint
 
-**Version:** 0.6 | **Status:** Planning in progress | **Updated:** 2026-11-18
+**Version:** 0.7 | **Status:** Planning in progress | **Updated:** 2026-11-19
 
 This is the living project-level design specification and index of individual system specifications. It records the current agreed direction, not a complete implementation plan. Detailed system requirements live in their linked specifications; approved cross-system requirements live here. No development or technology commitments are authorized by this document alone. Monetization is outside the current planning scope.
 
@@ -27,11 +27,11 @@ Build a human-directed, AI-assisted short-form clipping production system, initi
 - MVP first: prove a complete usable workflow before adding advanced automation or specialized agents. Preserve the endgame vision as reference, not an implementation mandate.
 
 ### Scope
-**Initial target:** one account; reference-driven creative development; authorized footage; raw highlight discovery (recordings and opt-in live sessions); owner selection; AI-directed editing; technical checks and human review; manual or supported approved publishing; basic analytics and human-led iteration.
+**Initial target:** one account; reference-driven creative development; authorized footage; raw highlight discovery (recordings and opt-in live sessions); owner selection; AI-directed editing; technical checks and human review; manual or supported approved publishing, with early upload automation a priority when feasible; native creator analytics and human-led iteration.
 
-**Later, subject to validation:** scheduled or event-triggered processing, centralized dashboard, supported publishing automation, additional accounts, automated trend monitoring and proactive highlight prediction. No fixed production quota; process owner-approved candidates within resource limits.
+**Later, subject to validation:** scheduled or event-triggered processing, centralized dashboard, further publishing automation, additional accounts, automated trend monitoring and proactive highlight prediction. No fixed production quota; process owner-approved candidates within resource limits.
 
-**Not currently required:** autonomous creative research agents, continuous operation, proprietary video-understanding model training, model fine-tuning, complex database/cloud infrastructure, monetization integrations.
+**Not currently required:** autonomous creative research agents, continuous operation, proprietary video-understanding model training, model fine-tuning, complex database/cloud infrastructure (a lightweight database is acceptable if justified), monetization integrations.
 
 ### High-level workflow (provisional component boundaries)
 Human + LLM creative discussion → approved creative knowledge / SOPs / templates → authorized source intake (recordings, live sources or existing clips) → highlight discovery → mandatory owner candidate selection → integrated AI video production (creative direction, editing, basic checks) → owner review / revision → approved publishing → analytics → human-led refinement.
@@ -63,16 +63,16 @@ The MVP replaces the detailed sequential endgame planning path. Systems 01 and 0
 | 01 | Creative knowledge management | Approved |
 | 02 | Content discovery and selection | Approved core design; feasibility open |
 | 03 | [Video production & review](systems/03_VIDEO_PRODUCTION_AND_REVIEW.md) | Approved MVP requirements; tools untested |
-| 04 | Publishing & analytics | Next — awaiting review |
-| 05 | Infrastructure & orchestration (including technology and Claude configuration) | Pending |
+| 04 | [Publishing & analytics](systems/04_PUBLISHING_AND_ANALYTICS.md) | Approved MVP requirements; integrations untested |
+| 05 | Infrastructure & orchestration (including technology and Claude configuration) | Next — awaiting design review |
 | 06 | Implementation & handoff | Pending |
 
 ### Known topics for later resolution
 - Highlight tools must be evaluated on authorized footage, useful raw clips or precise source timestamps, context preservation, reliability, integration, quality and cost. No vendor has been selected or tested in this planning package.
 - Determine how editing is executed according to owner-approved SOPs, whether through external software, custom code or both.
 - Design a simple review workflow before deciding whether a dedicated dashboard is needed initially; eventual intake and review UI must be user-friendly and support owner-controlled discovery and candidate pool management.
-- Determine platform-specific approved publishing methods; manual fallback is acceptable.
-- Agree on analytics collection and comparable metrics, SOP/template versioning and feedback review.
+- Investigate authorized platform-specific publishing automation early; manual upload remains a non-blocking fallback. Preserve owner approval for the actual final video and intended destinations, and platform consent requirements.
+- Use native creator analytics where available; only store or import metrics when useful. Choose file or lightweight database storage based on workflow needs. Maintain a persistent clip ID linked to each post, platform, and publication record; compare equivalent metrics/windows.
 - Design the actual project folder structure, access rules, scheduling, cost limits, validation and error recovery during their relevant stages.
 
 ## Planning documentation convention

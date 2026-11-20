@@ -1,6 +1,6 @@
 # AI Clipping Production System — Decision Log
 
-**Version:** 0.6 | **Updated:** 2026-11-18
+**Version:** 0.7 | **Updated:** 2026-11-19
 
 This log records significant decisions and their reasons. The current blueprint and linked system specifications are authoritative for approved requirements; this file preserves rationale and unresolved items. Entries below consolidate the visible planning discussion rather than claiming an independently maintained earlier log existed.
 
@@ -49,7 +49,13 @@ This log records significant decisions and their reasons. The current blueprint 
 | D037 | Agreed guardrails; details proposed | Review and owner approval before new external dependency/skill installation or execution, access expansion, external data sharing or spending. Protect API credentials and use least privilege, pinned dependencies and isolated testing where practical. Security measures are proposed implementation defaults, not a verified environment. |
 | D038 | Open | Select and test production tools on authorized footage; initial editing styles and actual SOP contents emerge from owner references and iteration. Publishing and analytics design is next. |
 
+| D039 | Agreed | Prioritize supported automated uploading early after the basic production loop works; use manual upload if integration is unavailable. Owner approval and platform requirements remain mandatory. |
+| D040 | Agreed | Use native creator analytics where accessible; no universal analytics integration, duplicate CSV or bespoke dashboard is required. Import/store only useful data; a database is acceptable if it simplifies operation. |
+| D041 | Agreed | Persistent clip identifier follows source, candidate, draft, approved output and each published post. Link performance to specific publication records and compare equivalent measurement windows. Naming/schema deferred to Stage 05. |
+| D042 | Agreed | Review performance on demand with Claude; owner approves lasting creative/SOP changes. No autonomous optimization or monetization tracking in MVP. Stage 04 established; Stage 05 is next. |
+
 ## Change history
+- v0.7 — Added approved Stage 04 publishing and analytics specification; prioritized early upload automation with manual fallback, native analytics, optional storage and persistent clip IDs. Updated blueprint and decision log. Systems 01–03 and endgame reference unchanged. No integrations implemented or accounts connected.
 - v0.6 — Established MVP planning sequence and approved Stage 03; added endgame reference, modular SOP guidance and proactive tool research/security guardrails. Updated Systems 01 and 02 for MVP interfaces; core creative/discovery requirements unchanged. No software installed, no Git branch created.
 - v0.5 — Incorporated owner review of System 02; established core design, clarified chat scope, context baseline, original framing, multiple discovery funnels and owner pool controls. Updated blueprint and decisions. System 01 unchanged; System 03 is next. No implementation or vendor selection.
 - v0.4 — Added System 02 draft including live discovery; recorded already-agreed intake, human selection and no-quota requirements; clarified System 01 selection role and Git delivery conventions. Prior System 02 design is still awaiting review. No technology selected or implemented.
