@@ -1,6 +1,6 @@
 # AI Clipping Production System — Decision Log
 
-**Version:** 0.9 | **Updated:** 2026-11-20
+**Updated:** 2026-12-13
 
 This log records significant decisions and their reasons. The current blueprint and linked system specifications are authoritative for approved requirements; this file preserves rationale and unresolved items. Entries below consolidate the visible planning discussion rather than claiming an independently maintained earlier log existed.
 
@@ -23,12 +23,12 @@ This log records significant decisions and their reasons. The current blueprint 
 | D015 | Open | Separate general and account-specific creative guidance now, later, or simply by sections in a single file? Revisit at infrastructure design unless owner decides earlier. |
 | D016 | Open | Select highlight discovery, editing, publishing and analytics tools only after evaluating fit, reliability and access. |
 | D017 | Proposed | Use a living blueprint and decision log during planning. Record one approved section at a time and consolidate for final Claude handoff. |
-| D018 | Proposed working convention | Maintain a separate detailed specification per system, linked from the blueprint; keep rationale in the decision log and avoid duplicated requirements. System 01 extracted unchanged in substance for v0.2. |
+| D018 | Proposed working convention | Maintain a separate detailed specification per system, linked from the blueprint; keep rationale in the decision log and avoid duplicated requirements. System 01 was extracted unchanged in substance. |
 
 | D019 | Agreed | With every deliverable, show the entire current project tree and exact relative destination for each new or revised file so the owner can maintain a local copy. Provide an initial ZIP with real empty placeholder directories. |
 | D020 | Provisional | Establish a lightweight supporting and operational directory skeleton now; finalize operational organization during System 08. No additional system design has been approved. |
 
-| D021 | Agreed | GitHub is the owner-maintained canonical repository. Deliver every changed file with exact path, full tree, explicit change classification and Conventional Commits summary/body; flag cross-system changes and baseline uncertainty. |
+| D021 | Agreed | GitHub is the owner-maintained canonical repository. Deliver every changed file with exact path, full tree, explicit change classification and a commit summary/body (format refined by D057); flag cross-system changes and baseline uncertainty. |
 | D022 | Agreed | Manual centralized intake for stream/video links, authorized local footage and existing clips; existing clips bypass discovery. |
 | D023 | Agreed | Human candidate selection is mandatory initially. No AI subjective rejection or approval; no fixed quota. Generate plentiful distinct candidates within resource limits. |
 | D024 | Agreed | Preserve setup, reaction and payoff; allow original footage retrieval and source timestamps where available. Flexible reframing was initially acceptable if source information remains recoverable; refined by D030 to preserve raw candidate framing for downstream editing. |
@@ -64,16 +64,15 @@ This log records significant decisions and their reasons. The current blueprint 
 | D049 | Agreed | Use concise standing instructions and an initial handoff prompt with detailed requirements retrieved from organized files. Avoid unnecessary context repetition; maintain durable work progress across sessions. |
 | D050 | Agreed direction; implementation open | Finalize the MVP planning package with four handoff documents: CLAUDE.md, implementation roadmap, acceptance criteria and initial handoff prompt. Begin with Claude onboarding and research, then approved implementation. Provider, tools, costs, runtime authentication and integration feasibility remain open. No execution or deployment authorized by planning. |
 
-## Change history
-- v0.9 — Completed MVP planning; added four handoff documents and updated blueprint and decision log. Retained Systems 01–05 and endgame reference unchanged. Roadmap is flexible, context is modular, and implementation/test results remain unverified.
-- v0.8 — Finalized cloud-first infrastructure, dashboard and lean assistant architecture. Added Stage 05 specification; updated blueprint, decision log, Systems 01–04 and endgame reference for consistency. No cloud provider or technical stack selected or tested; no deployment or spending.
-- v0.7 — Added approved Stage 04 publishing and analytics specification; prioritized early upload automation with manual fallback, native analytics, optional storage and persistent clip IDs. Updated blueprint and decision log. Systems 01–03 and endgame reference unchanged. No integrations implemented or accounts connected.
-- v0.6 — Established MVP planning sequence and approved Stage 03; added endgame reference, modular SOP guidance and proactive tool research/security guardrails. Updated Systems 01 and 02 for MVP interfaces; core creative/discovery requirements unchanged. No software installed, no Git branch created.
-- v0.5 — Incorporated owner review of System 02; established core design, clarified chat scope, context baseline, original framing, multiple discovery funnels and owner pool controls. Updated blueprint and decisions. System 01 unchanged; System 03 is next. No implementation or vendor selection.
-- v0.4 — Added System 02 draft including live discovery; recorded already-agreed intake, human selection and no-quota requirements; clarified System 01 selection role and Git delivery conventions. Prior System 02 design is still awaiting review. No technology selected or implemented.
-- v0.3 — Added empty placeholder directories and the agreed deliverable placement convention. Preserved System 01 design and existing filenames.
-- v0.2 — Extracted System 01 into its own specification, retained the blueprint as the project-level index, and documented the proposed per-system maintenance convention. No new production behavior approved.
-- v0.1 — Initial retrospective consolidation of System 00 and System 01. No files had previously been created for this planning record in the visible conversation. Remaining system specifications are pending.
+| D051 | Agreed | Script-first automation is a project-wide MVP requirement. Minimize avoidable LLM usage to support sustained production; prefer reusable code, templates, configurations and supported integrations over repetitive agent execution. Preserve human creative authority, quality and existing permission gates. |
+| D052 | Agreed direction; implementation open | Claude primarily builds and maintains an independently executable hosted video creation engine. Routine supported editing/rendering must need no general-purpose LLM calls or active chat; use optional bounded AI assistance for semantic decisions or novel revisions. Specialized model/compute costs remain separate. No engine, vendor, numeric budget or savings claim is approved or tested. |
 
-## Maintenance convention (proposed)
-At each review, record the outcome as agreed, proposed, open or superseded. Update the relevant system specification and blueprint index, append rationale for consequential changes, and increment the document version. Keep an explicit distinction between approved requirements and untested implementation assumptions.
+| D053 | Agreed | Adopt simple task-specific model routing, reusable analysis artifacts and optional independent AI checks; preserve script-first routine production and human approvals. No vendor or model selected. |
+| D054 | Agreed | Add concise PROJECT_STATUS.md as development HQ; review efficiency on demand or at natural milestones and use representative authorized regression tests. No always-on HQ/optimization agent. |
+| D055 | Agreed | Scope routine preapprovals to safe existing operations within owner-approved permissions and limits. Retain approvals for new tools, external data, credentials, spending, deployment and publication. |
+| D056 | Open | Investigate audiovisual provider selection and whether external content intelligence is useful now; advanced trend research and unrestricted permissions are not adopted. Prior research summaries are based on sampled visuals/captions, not full audio transcription. |
+
+| D057 | Agreed | GitHub is the canonical change history. Remove manual project/package and specification revision numbers, and do not duplicate commit history in this log. Use concise lowercase commit summaries with descriptive bodies, retain explicit file/path change reporting, and record decisions and rationale here. Preserve meaningful identifiers for production drafts, approved artifacts, cache invalidation and software dependencies. |
+
+## Maintenance convention
+At each review, record the outcome as agreed, proposed, open or superseded. Update the relevant system specification and blueprint index, append rationale for consequential changes, and use Git commits for file history. Do not increment a separate document or package version. Keep an explicit distinction between approved requirements and untested implementation assumptions.

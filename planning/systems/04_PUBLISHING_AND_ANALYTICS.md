@@ -1,6 +1,6 @@
 # MVP Stage 04 — Publishing & Analytics
 
-**Specification revision:** 1.1 | **Planning package:** 0.8 | **Status:** Owner-approved MVP design; integrations untested.
+**Status:** Owner-approved MVP design; integrations untested.
 
 ## Publishing
 Receive the actual owner-approved final video from Stage 03. Prepare suggested titles, descriptions, tags and applicable platform-specific export settings. Owner approves the intended destinations and publication details; preserve platform consent requirements and verify content rights. Investigate supported upload automation early, ideally soon after the basic production loop works. Evaluate existing tools, plugins, MCP integrations, scheduling services, official APIs or permitted computer-use workflows before custom implementation. Only use authorized accounts and age-eligible platform features; do not bypass access, platform or consent restrictions. Manual uploading remains a fully supported fallback and must not block MVP operation. No automatic posting of unapproved drafts. Confirm successful publication using actual platform results and report failures; do not blindly retry an uncertain upload or create duplicate posts.

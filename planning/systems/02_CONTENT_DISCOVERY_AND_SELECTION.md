@@ -1,6 +1,6 @@
 # System 02 — Content Discovery & Selection
 
-**Specification revision:** 1.2 planning | **Planning package:** 0.8 | **Date:** 2026-11-20
+**Date:** 2026-11-20
 
 **Status:** Core design established following owner review; implementation choices and explicitly identified open decisions remain unresolved. Cloud-first runtime direction is approved; no provider or tool has been tested or selected.
 

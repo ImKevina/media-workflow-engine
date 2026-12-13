@@ -1,7 +1,5 @@
 # System 01 — Creative Research & Knowledge Management
 
-**Specification revision:** 0.4 | **Planning package:** 0.8
-
 **Status:** Core design approved by owner; general vs. account-specific file organization remains open; shared access from the cloud runtime is required.
 
 ### Purpose
@@ -13,7 +11,10 @@ Maintain a centralized, evolving body of creative knowledge reflecting the owner
 3. Owner discusses references and observations with an LLM, which assists in articulation, questioning assumptions and analysis of accessible evidence.
 4. LLM drafts a concise set of conclusions and proposed changes, distinguishing owner preferences from untested ideas and observations.
 5. Owner approves the useful conclusions; update the creative knowledge document, retaining relevant reference links or notes where useful.
-6. When a conclusion changes production behavior, propose corresponding SOP or template revisions for approval. Preserve prior decisions and update conflicting guidance rather than blindly appending contradictions.
+6. When a conclusion changes production behavior, propose corresponding SOP or template revisions for approval. Translate repeatable approved guidance into executable engine settings, templates or code where practical; routine production should not need an LLM to reinterpret the same prose for every clip. Preserve prior decisions and update conflicting guidance rather than blindly appending contradictions.
+
+### Reusable reference analysis
+When useful, preserve timestamped transcript, visual observations and other structured analysis linked to the reference and analysis method/settings. Reuse it for subsequent discussions rather than repeatedly analyzing unchanged media; refresh only when inputs/settings change or quality requires it. Mark uncertainty and distinguish observed features from owner-approved preferences. Investigate suitable audiovisual models and frame/transcript approaches; use only approved providers and permitted media. No provider selected. Analysis is not itself approved creative guidance.
 
 ### Knowledge categories (expandable, not separate subsystems)
 Content selection; hooks; clip structure and payoff; pacing; visual layout and effects; captions; audio; owner preferences; relevant trends and ideas to test; mistakes to avoid.
@@ -58,7 +59,7 @@ Keep the initial format simple. The owner approved modular SOP files/subfolders 
 - The owner can initiate a discussion and turn approved conclusions into durable knowledge without requiring independent agents.
 - The LLM preserves the owner's creative judgment, distinguishes untested ideas from approved requirements and does not invent inaccessible reference details.
 - Relevant approved changes are reflected in SOPs/templates where appropriate, without leaving conflicting instructions.
-- Downstream workflows can retrieve the applicable current guidance without needing the entire chat history.
+- Downstream workflows can retrieve the applicable current guidance without needing the entire chat history; supported repeatable styles execute through approved versioned engine configurations without repeated general-purpose LLM reasoning.
 - One-off feedback does not silently become a permanent production rule.
 
 ### Deliberately excluded
