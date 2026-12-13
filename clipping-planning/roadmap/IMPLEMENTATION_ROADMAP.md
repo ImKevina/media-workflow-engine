@@ -1,0 +1,23 @@
+# Implementation roadmap
+
+The five specifications define the target. This sequence prioritizes the fastest evidence of useful production, not completing a separate system at a time. No implementation or integration is verified yet. Avoid another broad planning exercise.
+
+## 1. Onboard and clear the first real dependencies
+Inspect repository; read blueprint, status, system specs and tests once. Propose one small cloud-compatible stack and internal rendering toolchain with material alternatives, current official documentation, licenses, access, cost assumptions and permissions. Obtain the minimum owner inputs: authorized sample footage, representative reference/desired style, acceptable initial budget and required access. Do not make the owner choose every package. Batch approval of a reviewed dependency set or bounded deployment plan is appropriate; no unapproved new code execution, external transfers, spending or provisioning.
+
+Do a short feasibility check in parallel for recorded source access, live capture/chat permissions and eligible upload methods; do not require integrations to be solved before engine work. No need to choose audiovisual provider, external content intelligence service, full analytics stack or every future style. Investigate them only for concrete needs. Record useful evidence in existing files or a tool note, not another comprehensive PRD.
+
+## 2. Prove the internal engine on one authorized sample
+Before investing in a complete dashboard, use a small reproducible local development test or an approved hosted scratch environment. Owner reviews/approves source and a representative style. Implement one supported template with necessary edits and export using a minimal dependency set. Produce a real playable video, show the owner, revise it once, check technical quality and prove the engine itself renders it with no general-purpose LLM or editor-service access. Keep test footage private. This is an engineering spike/first slice of engine code to reuse, not a local-first product or a disposable parallel engine. No new framework solely for the demo. If rendering quality is poor, solve that before expanding UI and discovery.
+
+## 3. Put that same path in the cloud
+Reuse the tested engine in the minimal authenticated app/worker with durable private media and state, job recovery and explicit approval gates. One clip workbench: manual input/range, candidate playback and approval, hosted render, draft playback, parameter revision, final exact-output/destination approval, download and actual post record when authorized. Keep manual publication fallback; a labeled simulation is not a real post. Verify access from two devices, browser-independent work, protected secrets/media, resource limits, recovery and regression checks. This is the first usable release; cloud-first remains a requirement. Configure Git ignores and document reproducible setup/deploy commands, never secret values.
+
+## 4. Expand the same workflow
+Implement recorded discovery with one useful method, then opt-in live discovery with permitted chat/capture and synchronized relative spikes (~60s before/30s after initially). Research can be parallel; integrate all into the same candidate contract, not separate workflows. Test deduplication, missing data, stop controls and retention. Add supported automated upload early after approved output exists; verify actual post identity and duplicate prevention. Use native analytics and owner feedback, not a new reporting system. Add more styles, model integrations or controls when real footage or owner experience requires them. No continuously running agents or generalized trend monitoring.
+
+## 5. Validate the full agreed MVP
+Run the acceptance suite against actual supported workflows. First usable release is not full MVP completion: recorded/live discovery and automated publishing remain feasibility-dependent goals. If blocked, record evidence, fallback and next action, and obtain explicit owner agreement before calling the feature deferred. No claim that a manual fallback proves automated operation. Track useful observed costs, quality and latency; do not build metering infrastructure without need. Revisit advanced features only after operating evidence warrants them.
+
+## Ongoing work
+Keep current status concise; record durable decisions and test evidence without duplicating Git history. Make ordinary reversible engineering choices within approved scopes. Review repeated inference or operational bottlenecks at meaningful milestones, not through a perpetual optimizer. Maintain a small test suite and use targeted context retrieval. Report failed or unrun tests and consequential tradeoffs.

@@ -1,0 +1,7 @@
+# Endgame reference — deferred possibilities
+
+Not a parallel implementation or active requirement. The original granular planning path covered creative research, discovery, creative direction, editing, QA/review, publishing, analytics, infrastructure, orchestration, tooling and handoff. Those responsibilities are now consolidated into five specifications and one shared workflow.
+
+Potential later work: more complex creative plans and layouts, opt-in experiment variants, advanced QA, notifications/scheduling, additional discovery funnels, approved creator watchlists, continuous trend monitoring, richer analytics, multiple accounts and justified specialized agents or worker scaling. Model training and monetization are not current goals. Keep human authority and exact-output approval; do not assume that scale requires autonomous selection or third-party editing. All production remains inside the project-owned engine unless the owner explicitly changes scope.
+
+Live and recorded discovery and supported upload automation are retained MVP goals, not silently deferred here; see roadmap for sequencing. Optional audiovisual analysis and external content intelligence can be considered when evidence demonstrates a need; neither requires a separate subsystem. Add complexity in response to measured bottlenecks or an approved new capability. Preserve earlier plans in Git/historical snapshots rather than maintaining competing active implementations.
