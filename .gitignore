@@ -1,0 +1,51 @@
+# Private media and generated artifacts never go in Git (blueprint: no private media/runtime data)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.flv
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.srt
+*.vtt
+
+# Local engine workspace, runtime state and outputs
+/workspace/
+/media/
+/outputs/
+/runs/
+*.sqlite
+*.sqlite3
+*.db
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Models downloaded at runtime (e.g. transcription weights)
+/models/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
